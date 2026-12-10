@@ -151,22 +151,12 @@ O desenvolvimento deste projeto envolveu a aplicação de conhecimentos relacion
 - Acesso remoto via SSH.
 - Administração de ambientes em nuvem.
 
-## 👨‍💻 Autor
-
-**Dw4rtte**
-
-Estudante de Análise e Desenvolvimento de Sistemas, com formação técnica em Redes de Computadores e interesse em infraestrutura de TI, Cloud Computing e Segurança da Informação.
-
-<p align="left">
-  <a href="https://github.com/Dw4rtte">
-    <img src="https://img.shields.io/badge/GitHub-Dw4rtte-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-</p>
-
 ---
 
 <div align="center">
 
 **Multi-Cloud Architecture | Microsoft Azure + Amazon AWS**
+
+Projeto acadêmico desenvolvido durante o curso Técnico em Redes de Computadores pelo SENAI.
 
 </div>
